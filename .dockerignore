@@ -1,0 +1,7 @@
+.git
+.gitignore
+.env
+*.log
+uploads/products/*
+!uploads/products/.gitkeep
+local-mysql/

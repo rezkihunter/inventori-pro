@@ -1,0 +1,12 @@
+# Inventori Pro — konfigurasi Apache (XAMPP / shared hosting / VPS Apache)
+Options -Indexes
+DirectoryIndex index.php
+
+# File konfigurasi lingkungan tidak boleh diakses dari web
+<FilesMatch "^\.env">
+    Require all denied
+</FilesMatch>
+
+# Catatan produksi: setelah instalasi selesai di hosting publik,
+# hapus file install.php dari server (installer web otomatis menolak
+# berjalan lagi bila database sudah berisi user).

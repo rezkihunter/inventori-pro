@@ -1,0 +1,6 @@
+# Folder foto produk: hanya file gambar, tidak ada eksekusi kode
+Options -Indexes
+<FilesMatch "\.(php|phtml|php\d|sh|exe)$">
+    Require all denied
+</FilesMatch>
+php_admin_flag engine off

@@ -1,0 +1,21 @@
+# Kredensial & konfigurasi lokal — JANGAN pernah commit
+.env
+!.env.example
+
+# Database lokal (aplikasi memakai MySQL; file ini hanya pengaman bila ada dump lokal)
+*.sql.dump
+dump/
+*.log
+
+# Upload pengguna (foto produk) — struktur folder dipertahankan lewat .gitkeep
+uploads/products/*
+!uploads/products/.gitkeep
+!uploads/products/.htaccess
+
+# Sistem / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+local-mysql/
+.local/
