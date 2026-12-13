@@ -207,6 +207,10 @@ inventori-pro/
 
 ## Lisensi & Penggunaan
 
-Kode sumber di repo privat ini adalah hak milik pemilik perusahaan/repository.
-Gunakan untuk operasional internal; sesuaikan data contoh, identitas perusahaan
-(menu Pengaturan), dan kebijakan stok perusahaan Anda sebelum go-live.
+Inventori Pro dilisensikan di bawah **Apache License 2.0** — lihat file
+[`LICENSE`](LICENSE) dan [`NOTICE`](NOTICE). Anda bebas memakai, mengubah, dan
+mendistribusikan (termasuk untuk keperluan komersial) dengan menyertakan salinan
+lisensi dan atribusi; perangkat lunak disediakan apa adanya tanpa garansi.
+
+Selalu sesuaikan data contoh, identitas perusahaan (menu Pengaturan), dan
+kebijakan stok perusahaan Anda sebelum go-live.
