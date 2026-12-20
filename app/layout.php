@@ -45,28 +45,28 @@ function layout_top(string $title, string $activePage): void
 
     $role = user_role();
     $menu = [
-        ['Group', null, null, null, null],
+        ['Umum', null, null, null, null],
         ['Dashboard', 'dashboard', 'grid', ['admin','manager','operator','viewer'], null],
-        ['— STOK & GUDANG —', null, null, null, null],
+        ['Stok & Gudang', null, null, null, null],
         ['Stok per Gudang', 'stocks', 'layers', ['admin','manager','operator','viewer'], null],
         ['Barang Masuk', 'stock_in', 'in', ['admin','manager','operator'], null],
         ['Barang Keluar', 'stock_out', 'out', ['admin','manager','operator'], null],
         ['Transfer Antar Gudang', 'transfers', 'swap', ['admin','manager','operator'], null],
         ['Stock Opname', 'opname', 'clip', ['admin','manager','operator'], null],
         ['Kartu Stok & Mutasi', 'movements', 'doc', ['admin','manager','operator','viewer'], null],
-        ['— PEMBELIAN —', null, null, null, null],
+        ['Pembelian', null, null, null, null],
         ['Purchase Order', 'purchases', 'truck', ['admin','manager','operator'], null],
-        ['— MASTER DATA —', null, null, null, null],
+        ['Master Data', null, null, null, null],
         ['Produk', 'products', 'box', ['admin','manager','operator','viewer'], null],
         ['Kategori', 'categories', 'tag', ['admin','manager','operator'], null],
         ['Satuan', 'units', 'layers', ['admin','manager','operator'], null],
         ['Gudang / Lokasi', 'warehouses', 'warehouse', ['admin','manager','operator'], null],
         ['Supplier', 'suppliers', 'truck', ['admin','manager','operator'], null],
         ['Pelanggan / Departemen', 'customers', 'users', ['admin','manager','operator'], null],
-        ['— ANALISIS —', null, null, null, null],
+        ['Analisis', null, null, null, null],
         ['Laporan', 'reports', 'chart', ['admin','manager','operator','viewer'], null],
         ['Label Barcode', 'labels', 'barcode', ['admin','manager','operator'], null],
-        ['— SISTEM —', null, null, null, null],
+        ['Sistem', null, null, null, null],
         ['Manajemen User', 'users', 'users', ['admin'], null],
         ['Audit Log', 'audit', 'shield', ['admin','manager'], null],
         ['Pengaturan Perusahaan', 'settings', 'gear', ['admin'], null],
@@ -80,7 +80,7 @@ function layout_top(string $title, string $activePage): void
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($title) ?> — <?= e($company) ?></title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath d='M8 22V12h4v10H8zm6 0V8h4v14h-4zm6 0v-7h4v7h-4z' fill='white'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 </head>
 <body>
 <div class="shell">

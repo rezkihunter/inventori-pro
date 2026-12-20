@@ -69,7 +69,7 @@ page_head('Stok per Gudang', 'Kuantitas setiap produk pada setiap lokasi penyimp
       <span class="kpi-icon teal"><?= icon('warehouse') ?></span>
       <div>
         <div class="kpi-label"><?= e($w['code']) ?> · <?= e($w['name']) ?></div>
-        <div class="kpi-value" style="font-size:19px"><?= fmt_qty((float)($whTotals[$w['id']] ?? 0)) ?> <small class="muted" style="font-size:12px">unit tercampur semua satuan</small></div>
+        <div class="kpi-value"><?= fmt_qty((float)($whTotals[$w['id']] ?? 0)) ?> <small class="muted" style="font-size:12px">unit tercampur semua satuan</small></div>
         <div class="kpi-note">Nilai <?= e(rp((float)($whValues[$w['id']] ?? 0))) ?><?= empty($w['aktif']) ? ' · <span style="color:var(--red)">nonaktif</span>' : '' ?></div>
       </div>
     </div>

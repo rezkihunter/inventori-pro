@@ -78,8 +78,8 @@ if ($type === 'overview') {
     ?>
     <div class="grid-kpi">
       <div class="card kpi" style="margin-bottom:0"><span class="kpi-icon teal"><?= icon('box') ?></span><div><div class="kpi-label">Produk Aktif</div><div class="kpi-value"><?= number_format($totalProduk, 0, ',', '.') ?></div><div class="kpi-note">SKU terdaftar &amp; aktif</div></div></div>
-      <div class="card kpi" style="margin-bottom:0"><span class="kpi-icon blue"><?= icon('card') ?></span><div><div class="kpi-label">Nilai Persediaan (Harga Beli)</div><div class="kpi-value" style="font-size:20px"><?= e(rp($nilai)) ?></div><div class="kpi-note">Posisi saat ini</div></div></div>
-      <div class="card kpi" style="margin-bottom:0"><span class="kpi-icon violet"><?= icon('tag') ?></span><div><div class="kpi-label">Potensi Nilai Jual</div><div class="kpi-value" style="font-size:20px"><?= e(rp($nilaiJual)) ?></div><div class="kpi-note">Bila terjual semua</div></div></div>
+      <div class="card kpi" style="margin-bottom:0"><span class="kpi-icon blue"><?= icon('card') ?></span><div><div class="kpi-label">Nilai Persediaan (Harga Beli)</div><div class="kpi-value"><?= e(rp($nilai)) ?></div><div class="kpi-note">Posisi saat ini</div></div></div>
+      <div class="card kpi" style="margin-bottom:0"><span class="kpi-icon violet"><?= icon('tag') ?></span><div><div class="kpi-label">Potensi Nilai Jual</div><div class="kpi-value"><?= e(rp($nilaiJual)) ?></div><div class="kpi-note">Bila terjual semua</div></div></div>
       <div class="card kpi" style="margin-bottom:0"><span class="kpi-icon amber"><?= icon('bell') ?></span><div><div class="kpi-label">Perlu Reorder</div><div class="kpi-value"><?= $low ?></div><div class="kpi-note">Di bawah min / titik pesan ulang</div></div></div>
     </div>
     <div class="grid-2">

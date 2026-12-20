@@ -31,7 +31,7 @@ $tagline = setting('company_tagline', 'Sistem Manajemen Inventori & Gudang');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Masuk — <?= e($company) ?></title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Cpath d='M8 22V12h4v10H8zm6 0V8h4v14h-4zm6 0v-7h4v7h-4z' fill='white'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 </head>
 <body class="login-body">
 <div class="login-wrap">
